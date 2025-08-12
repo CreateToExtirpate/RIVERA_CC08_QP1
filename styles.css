@@ -1,0 +1,138 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head,
+.navi,
+.arti,
+.side-bar,
+.sect-left,
+.sect-right,
+.foot {
+    margin-bottom: 1vh;
+}
+
+.arti,
+.sect-left,
+.sect-right,
+.side-bar {
+    border-radius: 10px;
+    margin: 0 1vw 1vh 1vw;
+}
+
+body {
+    height: 100vh;
+    ;
+    background-color: bisque;
+}
+
+aside,
+.sect-left {
+    display: none;
+}
+
+.head {
+    height: 10vh;
+    text-align: center;
+    background-color: tomato;
+    color: white;
+}
+
+.head h1 {
+    padding-top: 5%;
+}
+
+.navi {
+    padding: 5px;
+    height: 4vh;
+    background-color: brown;
+    color: white;
+    text-align: center;
+}
+
+.navi a {
+    margin-right: 5vw;
+}
+
+.arti {
+    height: 36vh;
+    background-color: lightsalmon;
+    padding: 20px;
+}
+
+.sect-right {
+    height: 36vh;
+    background-color: lightseagreen;
+    color: white;
+    padding: 10px;
+}
+
+.foot {
+    position: absolute;
+    bottom: 0px;
+    height: 10vh;
+    width: 100%;
+    margin-bottom: 0vh;
+    background-color: tomato;
+    color: white;
+    text-align: center;
+}
+
+.foot p {
+    padding-top: 5%;
+}
+
+@media screen and (width >=599px) {
+
+    .arti,
+    .sect-left,
+    .sect-right,
+    .side-bar {
+        border-radius: 10px;
+        margin: 0 0 1vh 0;
+    }
+
+    .head,
+    .foot,
+    .sect-left,
+    .sect-right {
+        height: 12vh;
+    }
+
+    .head h1 {
+        padding-top: 3%;
+    }
+
+    .arti {
+        display: inline-block;
+        width: 79%;
+        height: 56vh;
+    }
+
+    .side-bar {
+        vertical-align: top;
+        display: inline-block;
+        width: 20%;
+        height: 56vh;
+        background-color: rgb(255, 178, 148);
+        padding: 10px;
+    }
+
+    .sect-left {
+        display: inline-block;
+        width: 49.4%;
+        background-color: lightseagreen;
+        color: white;
+        padding: 10px;
+    }
+
+    .sect-right {
+        display: inline-block;
+        width: 49%;
+        vertical-align: top;
+    }
+
+}
